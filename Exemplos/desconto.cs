@@ -11,6 +11,7 @@ public static class desconto
         int des = int.Parse(Console.ReadLine());
 
         int val = (pre * des) / 100;
-        Console.WriteLine("O valor final do produto é R$"+val);
+        int final = pre - val;
+        Console.WriteLine("O valor final do produto é R$"+final);
     }
 }
